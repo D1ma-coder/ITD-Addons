@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "auto-follow",
+  "name": "Автоподписка",
+  "version": "1.0.0",
+  "author": "D1ma-coder",
+  "description": "Подписывается на авторов публикаций, которые вы видите в ленте.",
+  "permissions": ["feed.follow"]
+}
