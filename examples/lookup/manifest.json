@@ -1,0 +1,9 @@
+{
+  "schema": 2,
+  "id": "lookup",
+  "name": "Профиль по нику",
+  "version": "1.0.0",
+  "author": "ИТД",
+  "description": "Укажите ник без @ и нажмите «Запустить».",
+  "permissions": ["user.read"]
+}

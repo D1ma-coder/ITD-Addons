@@ -1,0 +1,6 @@
+# Два поля профиля используют один ответ API
+let nick = me.username
+let total = me.followers
+let unread = notices.unread
+print @{nick} · Подписчиков — {total}
+if unread > 0 then print Новых уведомлений — {unread}
