@@ -1,11 +1,13 @@
 # Права, данные и диагностика
 
-[Главная](../README.md) · [Создание](create.md) · [Справочник](index.md) · [Язык](language.md) · [API](api.md) · [Примеры](examples.md) · [Права](safety.md)
+[Интерфейс и аудио](ui.md) · [Главная](../README.md) · [Создание](create.md) · [Справочник](index.md) · [Язык](language.md) · [API](api.md) · [Примеры](examples.md) · [Права](safety.md)
 
 ## Что вы разрешаете
 | Уровень | Права | Действия |
 | --- | --- | --- |
 | Обычный | Нет | Ввод настроек и вывод строк без вызовов API |
+| 🟠 Интерфейс | ui | Панели, кнопки и вкладки |
+| 🟠 Аудио | ui player | Воспроизведение выбранного пользователем файла |
 | 🟠 Чтение | me.read, user.read, post.read, feed.read, search.read, notices.read | Только [поля соответствующей группы](api.md) |
 | 🔴 Действие аккаунта | on feed.visible do follow | Проверка профилей видимых авторов, подписки и заявки от вашего имени |
 
@@ -29,4 +31,4 @@
 
 ---
 
-[Главная](../README.md) · [Создание](create.md) · [Справочник](index.md) · [Язык](language.md) · [API](api.md) · [Примеры](examples.md) · [Права](safety.md)
+[Интерфейс и аудио](ui.md) · [Главная](../README.md) · [Создание](create.md) · [Справочник](index.md) · [Язык](language.md) · [API](api.md) · [Примеры](examples.md) · [Права](safety.md)

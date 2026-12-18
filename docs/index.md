@@ -1,6 +1,6 @@
 # Справочник аддонов
 
-[Главная](../README.md) · [Создание](create.md) · [Справочник](index.md) · [Язык](language.md) · [API](api.md) · [Примеры](examples.md) · [Права](safety.md)
+[Интерфейс и аудио](ui.md) · [Главная](../README.md) · [Создание](create.md) · [Справочник](index.md) · [Язык](language.md) · [API](api.md) · [Примеры](examples.md) · [Права](safety.md)
 
 | Задача | Раздел |
 | --- | --- |
@@ -29,4 +29,4 @@ flowchart LR
 
 ---
 
-[Главная](../README.md) · [Создание](create.md) · [Справочник](index.md) · [Язык](language.md) · [API](api.md) · [Примеры](examples.md) · [Права](safety.md)
+[Интерфейс и аудио](ui.md) · [Главная](../README.md) · [Создание](create.md) · [Справочник](index.md) · [Язык](language.md) · [API](api.md) · [Примеры](examples.md) · [Права](safety.md)
