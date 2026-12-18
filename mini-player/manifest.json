@@ -1,8 +1,8 @@
 {
-  "schema": 2,
+  "schema": 3,
   "id": "mini-player",
   "name": "Мини-плеер",
-  "version": "1.0.0",
+  "version": "3.0.0",
   "author": "ИТД",
-  "description": "Слушайте музыку с устройства в компактной панели внизу экрана."
+  "description": "Прямой эфир Groove Salad от SomaFM в нижней панели."
 }

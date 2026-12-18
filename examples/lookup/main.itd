@@ -1,4 +1,0 @@
-input nick dimasus
-let name = user.name $nick
-let count = user.followers $nick
-print {name} · {count} подписчиков

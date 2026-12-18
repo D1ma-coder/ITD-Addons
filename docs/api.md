@@ -2,7 +2,7 @@
 
 [Главная](../README.md) · [Создание](create.md) · [Справочник](index.md) · [Язык](language.md) · [API](api.md) · [Примеры](examples.md) · [Права](safety.md)
 
-Каждая строка ниже — готовое присваивание. Добавьте `print {x}` для вывода. При объединении строк используйте разные имена переменных. Клиент определяет права автоматически. Обозначения групп в справочнике нужны только для пояснения.
+Каждая строка ниже — готовое присваивание. Добавьте `print(x);` для вывода. При объединении строк используйте разные имена переменных. Клиент определяет права автоматически. Обозначения групп в справочнике нужны только для пояснения.
 
 [Свой профиль](#me) · [Пользователь](#user) · [Публикация](#post) · [Лента](#feed) · [Поиск](#search) · [Уведомления](#notices)
 
@@ -12,10 +12,10 @@
 
 | Вызов | Результат |
 | --- | --- |
-| let x = me.name | Отображаемое имя |
-| let x = me.username | Ник |
-| let x = me.followers | Число подписчиков |
-| let x = me.following | Число подписок |
+| `const x = me.name();` | Отображаемое имя |
+| `const x = me.username();` | Ник |
+| `const x = me.followers();` | Число подписчиков |
+| `const x = me.following();` | Число подписок |
 
 ## user
 
@@ -23,10 +23,10 @@
 
 | Вызов | Результат |
 | --- | --- |
-| let x = user.name dimasus | Отображаемое имя |
-| let x = user.username dimasus | Ник |
-| let x = user.followers dimasus | Число подписчиков |
-| let x = user.following dimasus | Число подписок |
+| `const x = user.name("dimasus");` | Отображаемое имя |
+| `const x = user.username("dimasus");` | Ник |
+| `const x = user.followers("dimasus");` | Число подписчиков |
+| `const x = user.following("dimasus");` | Число подписок |
 
 ## post
 
@@ -34,12 +34,12 @@
 
 | Вызов | Результат |
 | --- | --- |
-| let x = post.text ID | Текст |
-| let x = post.author ID | Ник автора |
-| let x = post.likes ID | Число реакций |
-| let x = post.comments ID | Число комментариев |
-| let x = post.reposts ID | Число репостов |
-| let x = post.views ID | Просмотры |
+| `const x = post.text("ID");` | Текст |
+| `const x = post.author("ID");` | Ник автора |
+| `const x = post.likes("ID");` | Число реакций |
+| `const x = post.comments("ID");` | Число комментариев |
+| `const x = post.reposts("ID");` | Число репостов |
+| `const x = post.views("ID");` | Просмотры |
 
 ## feed
 
@@ -47,19 +47,19 @@
 
 | Вызов | Результат |
 | --- | --- |
-| let x = feed.count popular | Количество постов |
-| let x = feed.first popular | Текст первого поста или пустая строка |
-| let x = feed.likes following | Сумма реакций |
-| let x = feed.views clan | Сумма просмотров |
+| `const x = feed.count("popular");` | Количество постов |
+| `const x = feed.first("popular");` | Текст первого поста или пустая строка |
+| `const x = feed.likes("following");` | Сумма реакций |
+| `const x = feed.views("clan");` | Сумма просмотров |
 
 ## search
 
-Право `search.read`. Запрос виден серверу ИТД. Для фразы сначала объявите `input query музыка`.
+Право `search.read`. Запрос виден серверу ИТД. Для фразы сначала объявите `const query = input("музыка");`.
 
 | Вызов | Результат |
 | --- | --- |
-| let x = search.count $query | Количество пользователей в ответе |
-| let x = search.first $query | Ник первого пользователя или пустая строка |
+| `const x = search.count(query);` | Количество пользователей в ответе |
+| `const x = search.first(query);` | Ник первого пользователя или пустая строка |
 
 ## notices
 
@@ -67,7 +67,7 @@
 
 | Вызов | Результат |
 | --- | --- |
-| let x = notices.unread | Число непрочитанных уведомлений. Не отмечает их прочитанными |
+| `const x = notices.unread();` | Число непрочитанных уведомлений. Не отмечает их прочитанными |
 
 ## Расход запросов
 
