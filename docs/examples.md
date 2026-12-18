@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | Моя сводка | [Код](../examples/summary/main.itd) | [JSON](../examples/summary/manifest.json) |
 | Поиск по нику | [Код](../examples/lookup/main.itd) | [JSON](../examples/lookup/manifest.json) |
-| Автоподписка v1 | [Код](../auto-follow/main.itd) | [JSON](../auto-follow/manifest.json) |
+| Автоподписка v2 | [Код](../auto-follow/main.itd) | [JSON](../auto-follow/manifest.json) |
 
 ## Статистика ленты
 
@@ -36,15 +36,13 @@ print Найдено — {n}
 if n > 0 then print Первый результат — @{first}
 ```
 
-## Локальная настройка чтения
+## Автоподписка
 
-Версия 1, разрешения `posts.match` и `posts.collapse`. Оба правила сравнения используют общее право только один раз.
-
-```text
-textSize 18
-highlight концерт
-collapse спойлер
+```itd
+on feed.visible do follow
 ```
+
+Команда занимает весь файл main.itd. Её нельзя совмещать с чтением данных, выводом или параметрами. Клиент проверяет профили видимых авторов и может подписаться или отправить заявку от вашего имени. Лимит задаёт пользователь в приложении от 1 до 30 попыток в сутки, по умолчанию 10. Для нескольких включённых аддонов действует наименьший лимит аккаунта. [Подробнее](../auto-follow/README.md)
 
 ---
 

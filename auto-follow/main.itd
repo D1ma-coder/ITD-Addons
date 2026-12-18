@@ -1,1 +1,1 @@
-followFeed 10
+on feed.visible do follow

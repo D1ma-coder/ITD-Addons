@@ -2,8 +2,7 @@
   "schema": 2,
   "id": "summary",
   "name": "Моя сводка",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "author": "ИТД",
-  "description": "Показывает число подписчиков и новых уведомлений.",
-  "permissions": ["me.read", "notices.read"]
+  "description": "Показывает число подписчиков и новых уведомлений."
 }
